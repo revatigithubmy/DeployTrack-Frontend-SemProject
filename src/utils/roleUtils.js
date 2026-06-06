@@ -1,0 +1,5 @@
+export const ROLES = {
+  DEVELOPER: "DEVELOPER",
+  TESTER: "TESTER",
+  DEVOPS: "DEVOPS",
+};
